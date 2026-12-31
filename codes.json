@@ -1,1 +1,64 @@
-{"codes": {}}
+{
+  "codes": {
+    "222b9b85c0d8bef4b3bb34297ea16170": {
+      "active": true,
+      "createdAt": "2026-12-31",
+      "redeemedAt": null,
+      "redeemedBy": null
+    },
+    "23693f8b5547f884efa62369d4e16825": {
+      "active": true,
+      "createdAt": "2026-12-31",
+      "redeemedAt": null,
+      "redeemedBy": null
+    },
+    "3d8673578de551b53a42dbb4e3da2063": {
+      "active": true,
+      "createdAt": "2026-12-31",
+      "redeemedAt": null,
+      "redeemedBy": null
+    },
+    "4b37bca8553359110b4e1ab23e750ee1": {
+      "active": true,
+      "createdAt": "2026-12-31",
+      "redeemedAt": null,
+      "redeemedBy": null
+    },
+    "66d79a3076dc745c2c1ac993564780b1": {
+      "active": true,
+      "createdAt": "2026-12-31",
+      "redeemedAt": null,
+      "redeemedBy": null
+    },
+    "6cce5c3dfdf345908dbf01b3a58b3e1e": {
+      "active": true,
+      "createdAt": "2026-12-31",
+      "redeemedAt": null,
+      "redeemedBy": null
+    },
+    "bc1425865976fa9878739e74b71c7728": {
+      "active": true,
+      "createdAt": "2026-12-31",
+      "redeemedAt": null,
+      "redeemedBy": null
+    },
+    "e8ff4284e3d820677b043dca82849d35": {
+      "active": true,
+      "createdAt": "2026-12-31",
+      "redeemedAt": null,
+      "redeemedBy": null
+    },
+    "f169d461e3e7e6370b1fefe1b86a245f": {
+      "active": true,
+      "createdAt": "2026-12-31",
+      "redeemedAt": null,
+      "redeemedBy": null
+    },
+    "f5c54be3fb5875a4c255301a4d15a607": {
+      "active": true,
+      "createdAt": "2026-12-31",
+      "redeemedAt": null,
+      "redeemedBy": null
+    }
+  }
+}
